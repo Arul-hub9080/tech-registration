@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Dashboard - Students List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <div class="staffpage">
+         <p class="h1" style="font-family:'Gill Sans','Gill Sans MT',Calibri,'Trebuchet MS',sans-serif; font-size:25px; margin-left: 45%; margin-bottom: 20px;">
+            <b>A</b><i class="fa-brands fa-r-project"></i>T <b style="color:rgb(0,255,42)">TECH </b>
+        </p>
+        <h1>Staff Dashboard - Student Details</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Phone</th>
+                    <th>DOB</th>
+                </tr>
+            </thead>
+            <tbody id="staffStudentTableBody"></tbody>
+        </table>
+        <br>
+        <button onclick="login()">Logout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

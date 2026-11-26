@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="regb">
+
+    <div class="reg">
+        <p class="h1" style="font-family:'Gill Sans','Gill Sans MT',Calibri,'Trebuchet MS',sans-serif; font-size:25px;">
+            <b>A</b><i class="fa-brands fa-r-project"></i>T <b style="color:rgb(0,255,42)">TECH </b>
+        </p>
+
+        <p style="font-size:25px; margin-top:20px;">
+            Registration Form <i class="fa-solid fa-pen-to-square"></i>
+        </p>
+
+        <form id="regForm">
+            <table>
+                <tr>
+                    <td><label>Name</label></td>
+                    <td><input type="text" id="name2" required></td>
+                </tr>
+                <tr>
+                    <td><label>Age</label></td>
+                    <td><input type="number" id="age" min="1" max="120" required></td>
+                </tr>
+                <tr>
+                    <td><label>Gender</label></td>
+                    <td>
+                        <input type="radio" name="Gender" value="male" id="male" required> Male
+                        
+                        <input type="radio" name="Gender" value="female" id="female" style="margin-left: 5px;"> Female
+                       
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Email</label></td>
+                    <td><input type="email" id="email" required></td>
+                </tr>
+                <!-- <tr>
+                    <td><label for="pass">Password</label></td>
+                    <td><input type="password" id="pass" minlength="4" maxlength="8" required></td>
+                </tr>
+                <tr>
+                    <td><label>ShowPassword</label></td>
+                    <td><input type="checkbox" id="showpass" onclick="show2()"></td>
+                </tr> -->
+                <tr>
+                    <td><label>PhoneNo</label></td>
+                    <td><input type="tel" id="call" pattern="[0-9]{10}" title="10-digit phone number" required></td>
+                </tr>
+                <tr>
+                    <td><label>DOB</label></td>
+                    <td><input type="date" id="dob" required></td>
+                </tr>
+                <tr>
+                    <td><label>Role</label></td>
+                    <td>
+                        <select id="role" required>
+                            <option value="">---Select Role---</option>
+                            <option value="student">Student</option>
+                            <option value="staff">Staff</option>
+                            <option value="admin">Admin</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+
+            <input type="submit" class="bon" value="Register">
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
